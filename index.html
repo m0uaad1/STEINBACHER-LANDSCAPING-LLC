@@ -1,67 +1,158 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CAP Garland, LLC</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f0f0f0;
-      color: #333;
-    }
-    header {
-      background-color: #003366;
-      color: white;
-      padding: 30px 20px;
-      text-align: center;
-    }
-    section {
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-    h1, h2 {
-      color: #003366;
-    }
-    .contact {
-      background: #fff;
-      padding: 20px;
-      border-left: 5px solid #003366;
-      margin-top: 30px;
-    }
-    footer {
-      background-color: #003366;
-      color: white;
-      text-align: center;
-      padding: 15px;
-      margin-top: 50px;
-    }
-  </style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>STEINBACHER LANDSCAPING LLC — Anaheim, CA</title>
+<meta name="description" content="Steinbacher Landscaping LLC offers professional landscaping, turf installation, and outdoor design services in Anaheim, CA. Call (938) 242-1920 or email sevice@lorvynia.shop.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --green:#2e7d32;
+    --lime:#8bc34a;
+    --earth:#3a3a2a;
+    --sand:#f5f5e1;
+    --light:#f8fff5;
+    --text:#1b2b1b;
+    --muted:#506350;
+    --max:1200px;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:"Outfit",sans-serif;
+    background:var(--light);
+    color:var(--text);
+    line-height:1.6;
+  }
+  a{text-decoration:none;color:inherit}
+  img{max-width:100%;display:block;border-radius:12px}
+
+  header{
+    position:sticky;top:0;background:rgba(255,255,255,.95);
+    border-bottom:2px solid var(--lime);
+    z-index:50;
+    box-shadow:0 4px 12px rgba(0,0,0,.05);
+  }
+  nav{
+    max-width:var(--max);margin:0 auto;padding:12px 20px;
+    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  }
+  .brand{font-family:"Playfair Display",serif;font-weight:700;font-size:1.6rem;color:var(--green);}
+  .links{display:flex;gap:16px;flex-wrap:wrap;}
+  .links a{padding:8px 12px;border-radius:8px;background:rgba(139,195,74,.15);}
+  .links a:hover{background:var(--green);color:white;}
+
+  main{max-width:var(--max);margin:0 auto;padding:20px;}
+
+  /* Hero */
+  .hero{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;min-height:80vh;}
+  .hero h1{font-family:"Playfair Display",serif;font-size:clamp(36px,5vw,72px);font-weight:700;color:var(--green);margin-bottom:10px;}
+  .hero p{color:var(--muted);margin-bottom:20px;}
+  .btn{padding:12px 20px;border-radius:10px;font-weight:600;border:2px solid var(--green);cursor:pointer;}
+  .btn-primary{background:var(--green);color:white;}
+  .btn-primary:hover{opacity:.9;}
+  .btn-outline{background:none;color:var(--green);}
+  .btn-outline:hover{background:rgba(46,125,50,.1);}
+  .hero img{border:3px solid var(--lime);}
+
+  section{padding:60px 0 0;}
+  h2{font-family:"Playfair Display",serif;font-size:30px;color:var(--green);margin-bottom:10px;}
+  .muted{color:var(--muted);margin-bottom:20px;}
+
+  /* Gallery */
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;}
+  .gallery img{border:2px solid var(--lime);transition:.3s;}
+  .gallery img:hover{transform:scale(1.04);}
+
+  /* Contact */
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px;}
+  input,textarea{width:100%;padding:12px;border-radius:8px;border:1px solid var(--lime);background:white;color:var(--text);}
+  textarea{min-height:100px;}
+  input:focus,textarea:focus{outline:none;box-shadow:0 0 0 3px rgba(139,195,74,.3);}
+  .send{margin-top:10px;padding:12px 18px;border:0;border-radius:8px;font-weight:700;background:var(--green);color:white;cursor:pointer;}
+  .send:hover{opacity:.9;}
+  iframe{width:100%;height:320px;border:2px solid var(--lime);border-radius:12px;}
+  footer{text-align:center;color:var(--muted);margin-top:50px;padding:30px 0;border-top:2px solid var(--lime);}
+  @media(max-width:900px){.hero{grid-template-columns:1fr}.contact{grid-template-columns:1fr}}
+</style>
 </head>
+
 <body>
-  <header>
-    <h1>CAP Garland, LLC</h1>
-    <p>Private Investment Fund</p>
-  </header>
+<header>
+  <nav>
+    <div class="brand">STEINBACHER LANDSCAPING LLC</div>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
 
+<main>
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div>
+      <h1>Design. Grow. Thrive.</h1>
+      <p>Steinbacher Landscaping LLC transforms ordinary spaces into lush, vibrant outdoor experiences. From lawns to lighting — we build beauty that lasts.</p>
+      <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+      <a href="tel:+19382421920" class="btn btn-outline">(938) 242-1920</a>
+    </div>
+    <img src="https://florida51.ru/thumb/2/z4OcB8KrRMHcjnvI8L-EvA/r/d/b_bl2_pic_6-min.png" alt="Beautiful landscape">
+  </section>
+
+  <!-- SERVICES -->
   <section>
-    <h2>About Us</h2>
-    <p>CAP Garland, LLC is a Washington-based private investment fund focused on delivering value through diversified investment strategies.</p>
+    <h2>Our Services</h2>
+    <p class="muted">Comprehensive landscaping solutions for homes and businesses across Anaheim and beyond.</p>
+    <ul class="muted">
+      <li>🌱 Lawn design and maintenance</li>
+      <li>🌿 Artificial & natural turf installation</li>
+      <li>🪴 Garden planning and irrigation</li>
+      <li>🧱 Hardscape design (patios, walkways, stones)</li>
+      <li>💧 Eco-friendly water systems and lighting</li>
+    </ul>
+  </section>
 
-    <h2>Contact</h2>
-    <div class="contact">
-      <p><strong>Address:</strong> 915 W 2nd Ave, Spokane, WA 99201</p>
-      <p><strong>Email:</strong> <a href="mailto:ryanberg@capgarland.shop">ryanberg@capgarland.shop</a></p>
-      <p><strong>Phone:</strong> (509) 822-3850</p>
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>Our Work</h2>
+    <div class="gallery">
+      <img src="https://kenzifurniture.com/wp-content/uploads/2020/08/Carpet_barn_-_benefits_of_artificial_grass_1528190763_prev.jpg" alt="Artificial grass installation">
+      <img src="https://pamyatnik-kamen.ru/image/cache/catalog/gazon-trava-na-mogilu/gazon-naturalnyy-na-mogilu-02-700x800.jpg" alt="Natural turf">
+      <img src="https://gardenparadisse.ru/netcat_files/cache/274984b8c0da461c0a3494a3699dd2f0_1500x1500x0.jpeg" alt="Garden design">
+      <img src="https://asset.conrad.com/media10/isa/160267/c1/-/en/002359381PI01/image.jpg" alt="Outdoor lighting system">
     </div>
   </section>
 
-  <footer>
-    &copy; 2025 CAP Garland, LLC. All rights reserved.
-  </footer>
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <div>
+        <p><strong>Email:</strong> <a href="mailto:sevice@lorvynia.shop">sevice@lorvynia.shop</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+19382421920">(938) 242-1920</a></p>
+        <p><strong>Address:</strong> State College Blvd, Anaheim, CA 92806, United States</p>
+        <iframe src="https://www.google.com/maps?q=State+College+Blvd,+Anaheim,+CA+92806&output=embed"></iframe>
+      </div>
+      <div>
+        <form onsubmit="event.preventDefault(); window.location.href='mailto:sevice@lorvynia.shop?subject=Landscaping%20Quote&body=' + encodeURIComponent(document.getElementById('msg').value);">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea id="msg" placeholder="Tell us about your landscaping project"></textarea>
+          <button class="send" type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> STEINBACHER LANDSCAPING LLC · Anaheim, CA
+</footer>
+
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
